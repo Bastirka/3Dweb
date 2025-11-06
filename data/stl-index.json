@@ -1,0 +1,73 @@
+[
+  {
+    "id": "gear-20t",
+    "name": "Involute Gear 20T Module 1",
+    "description": "Parametric involute spur gear, 20 teeth, module 1. Great for testing meshing.",
+    "tags": [
+      "gear",
+      "mechanical",
+      "module1",
+      "spurs"
+    ],
+    "source": {
+      "name": "Printables",
+      "url": "https://www.printables.com/"
+    },
+    "image": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?w=1200",
+    "files": [
+      {
+        "type": "stl",
+        "url": "https://example.com/gear20t.stl"
+      }
+    ],
+    "popularity": 120,
+    "createdAt": "2025-09-10T10:00:00Z"
+  },
+  {
+    "id": "miata-emblem-plate",
+    "name": "Miata Emblem Plate",
+    "description": "Small plate for NA/NB emblem mockups. Two-hole mount with countersink.",
+    "tags": [
+      "car",
+      "miata",
+      "jdm",
+      "plate"
+    ],
+    "source": {
+      "name": "Thingiverse",
+      "url": "https://www.thingiverse.com/"
+    },
+    "image": "https://images.unsplash.com/photo-1550355291-bbee04a92027?w=1200",
+    "files": [
+      {
+        "type": "stl",
+        "url": "https://example.com/miata-plate.stl"
+      }
+    ],
+    "popularity": 300,
+    "createdAt": "2025-08-20T12:00:00Z"
+  },
+  {
+    "id": "table-bracket-l",
+    "name": "Table Corner L-Bracket",
+    "description": "Reinforced L bracket with fillets. 90\u00d790\u00d720 mm. 4\u00d7 M6 holes.",
+    "tags": [
+      "bracket",
+      "hardware",
+      "furniture"
+    ],
+    "source": {
+      "name": "Cults3D",
+      "url": "https://cults3d.com/"
+    },
+    "image": "https://images.unsplash.com/photo-1487700160041-babef9c3cb55?w=1200",
+    "files": [
+      {
+        "type": "stl",
+        "url": "https://example.com/bracket-l.stl"
+      }
+    ],
+    "popularity": 75,
+    "createdAt": "2025-10-01T09:00:00Z"
+  }
+]
